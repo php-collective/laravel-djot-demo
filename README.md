@@ -165,6 +165,4 @@ The demo configures profiles for every Djot extension supported by the library:
 
 See `config/djot.php` for the full example configuration covering every profile used by the demo.
 
-## License
-
 MIT
