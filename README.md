@@ -164,5 +164,3 @@ The demo configures profiles for every Djot extension supported by the library:
 ## Configuration
 
 See `config/djot.php` for the full example configuration covering every profile used by the demo.
-
-MIT
