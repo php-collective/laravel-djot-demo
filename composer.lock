@@ -2536,16 +2536,16 @@
         },
         {
             "name": "php-collective/djot",
-            "version": "0.1.25",
+            "version": "0.1.39",
             "source": {
                 "type": "git",
                 "url": "https://github.com/php-collective/djot-php.git",
-                "reference": "f3f6a70f5296dd4170b87c9b2819d6466342c8c5"
+                "reference": "9cf983f7182b5e0c22f2b97f50eb224c90008e2a"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/php-collective/djot-php/zipball/f3f6a70f5296dd4170b87c9b2819d6466342c8c5",
-                "reference": "f3f6a70f5296dd4170b87c9b2819d6466342c8c5",
+                "url": "https://api.github.com/repos/php-collective/djot-php/zipball/9cf983f7182b5e0c22f2b97f50eb224c90008e2a",
+                "reference": "9cf983f7182b5e0c22f2b97f50eb224c90008e2a",
                 "shasum": ""
             },
             "require": {
@@ -2553,12 +2553,17 @@
             },
             "require-dev": {
                 "nikic/php-fuzzer": "^0.0.11",
-                "php-collective/code-sniffer": "dev-master",
+                "php-collective/code-sniffer": "^0.6.8",
                 "phpstan/phpstan": "^2.1.32",
                 "phpunit/phpunit": "^11.0 || ^12.0 || ^13.0"
             },
+            "suggest": {
+                "ext-iconv": "Reads HTML that declares a charset other than UTF-8 or ISO-8859-1 in HtmlToDjot.",
+                "ext-intl": "Recommended for heading-ID transliteration: enables ICU romanization of non-Latin scripts (e.g. CJK, Arabic). Without it, a baked map covers Latin/Cyrillic/Greek/punctuation identically and other scripts fall back to generated `s-N` ids."
+            },
             "bin": [
-                "bin/djot"
+                "bin/djot",
+                "bin/djot-watch"
             ],
             "type": "library",
             "autoload": {
@@ -2577,6 +2582,7 @@
                 }
             ],
             "description": "A PHP parser for Djot, a modern light markup language",
+            "homepage": "https://php-collective.github.io/djot-php/",
             "keywords": [
                 "djot",
                 "markdown",
@@ -2585,7 +2591,7 @@
             ],
             "support": {
                 "issues": "https://github.com/php-collective/djot-php/issues",
-                "source": "https://github.com/php-collective/djot-php/tree/0.1.25"
+                "source": "https://github.com/php-collective/djot-php/tree/0.1.39"
             },
             "funding": [
                 {
@@ -2593,7 +2599,7 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-04-02T02:19:37+00:00"
+            "time": "2026-12-30T20:33:19+00:00"
         },
         {
             "name": "php-collective/laravel-djot",
@@ -2601,12 +2607,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/php-collective/laravel-djot.git",
-                "reference": "b2bbc034aa5a50bdb8c839246f031fb4e5508458"
+                "reference": "7bd8fe3eae480f0342e0cc22643c93cc0ce4da9a"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/php-collective/laravel-djot/zipball/b2bbc034aa5a50bdb8c839246f031fb4e5508458",
-                "reference": "b2bbc034aa5a50bdb8c839246f031fb4e5508458",
+                "url": "https://api.github.com/repos/php-collective/laravel-djot/zipball/7bd8fe3eae480f0342e0cc22643c93cc0ce4da9a",
+                "reference": "7bd8fe3eae480f0342e0cc22643c93cc0ce4da9a",
                 "shasum": ""
             },
             "require": {
@@ -2650,7 +2656,7 @@
                 }
             ],
             "description": "Laravel integration for php-collective/djot — Blade directives, services, validation, and caching",
-            "homepage": "https://github.com/php-collective/laravel-djot",
+            "homepage": "https://php-collective.github.io/laravel-djot/",
             "keywords": [
                 "blade",
                 "djot",
@@ -2663,7 +2669,7 @@
                 "issues": "https://github.com/php-collective/laravel-djot/issues",
                 "source": "https://github.com/php-collective/laravel-djot/tree/master"
             },
-            "time": "2026-04-11T18:11:52+00:00"
+            "time": "2026-11-11T01:56:52+00:00"
         },
         {
             "name": "phpoption/phpoption",
