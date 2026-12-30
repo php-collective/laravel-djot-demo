@@ -127,6 +127,8 @@ class DemoController extends Controller
 
         [Click me](javascript:alert('XSS'))
 
+        `<b>Raw HTML</b>`{=html}
+
         More normal content.
         DJOT;
 
@@ -267,7 +269,8 @@ class DemoController extends Controller
         This is a note.
         :::
 
-        ::: warning Custom Title
+        {title="Custom Title"}
+        ::: warning
         Be careful with this.
         :::
 
